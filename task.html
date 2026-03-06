@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Sat Task</title>
+     <link rel="stylesheet" href="task.css">
+     <link href="https://fonts.googleapis.com/css2?family=Scope+One&display=swap" rel="stylesheet">
+     <script src="https://kit.fontawesome.com/d23ee4ef67.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+     <!-- --------------- Circle --------------- -->
+     <div class="circle one"></div>
+     <div class="circle two"></div>
+
+     <div id="modeChoose">
+          <div class="content">
+               <p>Welcome to the <br> <b>Frontend Quiz!</b></p> <br>
+               <i>Pick a subject to get started</i>
+          </div>
+          <div id="modeList">
+               <div class="mode" id="htmlBut">
+                    <i class="fa-brands fa-html5"></i>
+                    <p>HTML</p>
+               </div>
+               <div class="mode" id="cssBut">
+                    <i class="fa-brands fa-css3-alt"></i>
+                    <p>CSS</p>
+               </div>
+               <div class="mode" id="jsBut">
+                    <i class="fa-brands fa-node-js"></i>
+                    <p>JAVA SCRIPT</p>
+               </div>
+               <div class="mode" id="accessBut">
+                    <img src="accessibility.png"></img>
+                    <p>ACCESSIBILITY</p>
+               </div>
+          </div>
+     </div>
+
+     <div id="quizPlace">
+          <div id="modeIcon">
+               <i class="fa-brands fa-html5"></i>
+               <p>HTML</p>
+          </div>
+          <div class="inputArea">
+               <div>
+                    <p class="question">Question <span id="currentQues"></span> of 10</p>
+                    <h1 id="quesArea">what is the output of the given color vode for the give string five color are
+                         there fins it </h1>
+                    <div class="mainBar">
+                         <div id="progressBar"></div>
+                    </div>
+               </div>
+               <div>
+                    <div id="options">
+                         <div id="option_A" class="option"> <span>A</span>
+                              <p id="option_A_cho"></p>
+                         </div>
+                         <div id="option_B" class="option"> <span>B</span> 
+                              <p id="option_B_cho"></p>
+                         </div>
+                         <div id="option_C" class="option"> <span>C</span>
+                              <p id="option_C_cho"></p>
+                          </div>
+                         <div id="option_D" class="option"> <span>D</span>
+                              <p id="option_D_cho"></p>
+                          </div>
+                    </div>
+                    <button id="submit">Submit</button>
+               </div>
+          </div>
+     </div>
+
+     <div id="finalResultContainer">
+          <div id="finalResultDiv">
+               <h1>Quiz Result</h1>
+               <div class="outterCir">
+                    <div id="correctAnsCir"></div>
+               </div>
+               <p>You get <span id="correctAnsNum">0</span> / 10</p>
+               <span id="instruction"></span>
+          </div>
+     </div>
+
+     <script src="task.js"></script>
+</body>
+
+</html>
